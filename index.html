@@ -1,1 +1,127 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10243D">
+  <title>الأمن العام | منطقة نمر</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="logo">✦</div>
+    <div>
+      <h2>الأمن العام</h2>
+      <small>منطقة نمر</small>
+    </div>
+  </div>
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  <nav id="nav">
+    <a href="#home">الرئيسية</a>
+    <a href="#about">عن القطاع</a>
+    <a href="#employees">الموظفون</a>
+    <a href="#laws">الأنظمة</a>
+    <a href="#decisions">القرارات</a>
+    <a href="#circulars">التعاميم</a>
+    <a href="#departments">الإدارات</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="tag">البوابة الإلكترونية الرسمية</span>
+      <h1>قطاع الأمن العام</h1>
+      <h2>منطقة نمر</h2>
+      <p>الأمن مسؤولية، والانضباط أساس العمل، وخدمة المنطقة شرف.</p>
+      <a class="main-btn" href="#about">اكتشف القطاع</a>
+    </div>
+    <div class="hero-emblem">✦</div>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><strong id="employeeCount">0</strong><span>الموظفون</span></div>
+    <div class="stat"><strong id="departmentCount">0</strong><span>الإدارات</span></div>
+    <div class="stat"><strong id="decisionCount">0</strong><span>القرارات</span></div>
+    <div class="stat"><strong id="circularCount">0</strong><span>التعاميم</span></div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="section-heading">
+      <span>01 / INTRODUCTION</span>
+      <h2>عن قطاع الأمن العام</h2>
+    </div>
+    <div class="about-card">
+      <h3>رسالتنا</h3>
+      <p>يُعنى قطاع الأمن العام بالمحافظة على الأمن والنظام، وتنظيم العمل الأمني، ومتابعة منسوبيه، وتطبيق الأنظمة والتعليمات المعتمدة في منطقة نمر.</p>
+      <p>تعمل هذه البوابة مرجعاً إلكترونياً للموظفين والإدارات، وتوثيقاً للقرارات والتعاميم واللوائح الرسمية.</p>
+    </div>
+  </section>
+
+  <section class="section" id="employees">
+    <div class="section-heading">
+      <span>02 / PERSONNEL</span>
+      <h2>دليل الموظفين</h2>
+      <p>السجل الرسمي لمنسوبي قطاع الأمن العام.</p>
+    </div>
+    <input id="employeeSearch" class="search" placeholder="ابحث باسم الموظف أو رتبته..." oninput="searchEmployees()">
+    <div class="cards" id="employeesList"></div>
+  </section>
+
+  <section class="section" id="laws">
+    <div class="section-heading">
+      <span>03 / REGULATIONS</span>
+      <h2>الأنظمة واللوائح</h2>
+    </div>
+    <div class="cards">
+      <article class="info-card"><span>01</span><h3>النظام الأساسي</h3><p>التعريف بالقطاع واختصاصاته وهيكله الإداري.</p></article>
+      <article class="info-card"><span>02</span><h3>الانضباط الوظيفي</h3><p>ضوابط الالتزام والواجبات والمسؤوليات.</p></article>
+      <article class="info-card"><span>03</span><h3>نظام الترقيات</h3><p>الشروط والضوابط الخاصة بالترقيات.</p></article>
+      <article class="info-card"><span>04</span><h3>المخالفات والعقوبات</h3><p>المخالفات والإجراءات الإدارية المعتمدة.</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="decisions">
+    <div class="section-heading">
+      <span>04 / DECISIONS</span>
+      <h2>القرارات الإدارية</h2>
+    </div>
+    <div id="decisionsList" class="records"></div>
+  </section>
+
+  <section class="section" id="circulars">
+    <div class="section-heading">
+      <span>05 / CIRCULARS</span>
+      <h2>التعاميم الرسمية</h2>
+    </div>
+    <div id="circularsList" class="records"></div>
+  </section>
+
+  <section class="section" id="departments">
+    <div class="section-heading">
+      <span>06 / DEPARTMENTS</span>
+      <h2>الإدارات والأقسام</h2>
+    </div>
+    <div class="cards" id="departmentsList"></div>
+  </section>
+
+  <section class="contact">
+    <span>PUBLIC SECURITY</span>
+    <h2>قطاع الأمن العام</h2>
+    <p>منطقة نمر</p>
+    <p>البوابة الرسمية للقطاع ومنسوبيه.</p>
+  </section>
+</main>
+
+<footer>
+  <p>جميع الحقوق محفوظة © <span id="year"></span></p>
+  <strong>الأمن العام | منطقة نمر</strong>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
